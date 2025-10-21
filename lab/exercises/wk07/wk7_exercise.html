@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Week 7 Exercise - CSS Layout</title>
+    <meta name="description" content="Week 7 CSS Layout Exercise">
+    <meta name="author" content="Sidney Gomes C. do Bomfim">
+    <link rel="shortcut icon" href="favicon.ico">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+        }
+        
+        .container {
+            width: 1200px;
+            margin: 0 auto;
+            border: 3px solid red;
+        }
+        
+        header, footer, main, article, aside {
+            border: 3px solid red;
+            padding: 20px;
+            margin: 10px;
+        }
+        
+        header, footer {
+            height: 100px;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+        
+        .content {
+            display: flex;
+            height: 200px;
+        }
+        
+        main {
+            flex: 1;
+            background-color: #e8f4f8;
+            height: 200px;
+        }
+        
+        article {
+            flex: 1;
+            background-color: #d4eaf7;
+            height: 200px;
+        }
+        
+        aside {
+            flex: 1;
+            background-color: #bdd6e6;
+            height: 200px;
+        }
+        
+        .last-modified {
+            text-align: center;
+            margin-top: 10px;
+            font-style: italic;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Header</h1>
+        </header>
+        
+        <div class="content">
+            <main>
+                <h2>Main</h2>
+                <p>Main content area</p>
+            </main>
+            
+            <article>
+                <h2>Article</h2>
+                <p>Article content area</p>
+            </article>
+            
+            <aside>
+                <h2>Aside</h2>
+                <p>Aside content area</p>
+            </aside>
+        </div>
+        
+        <footer>
+            <h2>Footer</h2>
+        </footer>
+        
+        <div class="last-modified" id="lastModified">
+            This page was last modified on: <span id="modDate"></span>
+        </div>
+    </div>
+
+    <script>
+       
+        document.getElementById('modDate').textContent = document.lastModified;
+    </script>
+    
+    <script src="https://my.gblearn.com/js/loadscript.js"></script>
+</body>
+</html>

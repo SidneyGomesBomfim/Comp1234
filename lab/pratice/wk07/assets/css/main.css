@@ -1,0 +1,164 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+#wrapper {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    overflow: hidden;
+}
+
+header h1 {
+    margin: 0;
+    float: left;
+}
+
+#logo {
+    float: right;
+    height: 60px;
+}
+
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    float: left;
+    width: 200px;
+    height: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin-bottom: 10px;
+}
+
+.button {
+    display: block;
+    padding: 10px;
+    background-color: #0066cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #004499;
+}
+
+
+main {
+    overflow: hidden;
+    padding: 20px;
+}
+
+
+aside {
+    float: left;
+    width: 250px;
+    margin-right: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+}
+
+
+article {
+    float: left;
+    width: 600px;
+    padding: 15px;
+}
+
+
+#images {
+    clear: both;
+    padding: 20px;
+    text-align: center;
+}
+
+#images img {
+    margin: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+}
+
+
+footer {
+    clear: both;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+.loremp {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.classatt {
+    font-style: italic;
+    color: #666;
+}
+
+#idatt {
+    font-weight: bold;
+    color: #0066cc;
+}
+
+pre {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+address {
+    font-style: normal;
+    background-color: #e9f7fe;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+ul, ol {
+    margin-left: 20px;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+}
